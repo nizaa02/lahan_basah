@@ -1,0 +1,635 @@
+/* =================================
+   PENGATURAN DASAR
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9f5;
+    color: #263b2d;
+    line-height: 1.7;
+}
+
+/* =================================
+   HEADER DAN NAVIGASI
+================================= */
+
+.header {
+    background: #173d2a;
+    color: white;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b8df9d;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* =================================
+   TOMBOL
+================================= */
+
+.btn {
+    display: inline-block;
+    background: #3f7950;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #285c3a;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   HALAMAN BERANDA
+================================= */
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+
+    background:
+        linear-gradient(rgba(12, 42, 27, 0.72),
+            rgba(12, 42, 27, 0.72)),
+        url("https://asiasociety.org/files/uploads/371images/140107_POD_Indonesia.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.eyebrow {
+    color: #75a978;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero .eyebrow {
+    color: #c7e7ad;
+}
+
+.hero h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* =================================
+   INTRODUKSI
+================================= */
+
+.intro {
+    max-width: 850px;
+    margin: 75px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.intro h2,
+.section-heading h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro p:last-child {
+    color: #647268;
+}
+
+/* =================================
+   KARTU MATERI
+================================= */
+
+.materi-section {
+    padding: 60px 7%;
+    background: #edf3eb;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading p:last-child {
+    color: #68766b;
+}
+
+.materi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.materi-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #263b2d;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.materi-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 9px 20px rgba(0, 0, 0, 0.12);
+}
+
+.materi-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.card-content span {
+    color: #3f7950;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* =================================
+   BAGIAN KUIS DI BERANDA
+================================= */
+
+.callout {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.callout h2 {
+    margin-bottom: 10px;
+}
+
+.callout p {
+    margin-bottom: 20px;
+    color: #647268;
+}
+
+/* =================================
+   HALAMAN MATERI
+================================= */
+
+.page-banner {
+    background: #e4eee2;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-banner h1 {
+    font-size: 35px;
+    color: #244b31;
+}
+
+.detail-container {
+    max-width: 1050px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+.detail-image {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 13px;
+    margin-bottom: 30px;
+    display: block;
+}
+
+.detail-content {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+.detail-content h2 {
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+.detail-content h3 {
+    margin: 25px 0 12px;
+}
+
+.detail-content p {
+    color: #59685d;
+    margin-bottom: 15px;
+}
+
+.detail-content ul {
+    padding-left: 25px;
+    margin-bottom: 30px;
+}
+
+.detail-content li {
+    margin-bottom: 10px;
+}
+
+/* =================================
+   HALAMAN KUIS
+================================= */
+
+.quiz-container {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+.question {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.question h3 {
+    margin-bottom: 15px;
+}
+
+.option {
+    display: block;
+    padding: 10px;
+    margin: 7px 0;
+    background: #f3f7f1;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option:hover {
+    background: #e4eee2;
+}
+
+.option input {
+    margin-right: 9px;
+    accent-color: #3f7950;
+}
+
+/* HASIL KUIS */
+
+.quiz-result h2 {
+    margin-bottom: 10px;
+}
+
+.quiz-result h3 {
+    margin-bottom: 8px;
+}
+
+.quiz-result p {
+    margin-bottom: 15px;
+}
+
+/* =================================
+   HALAMAN TENTANG
+================================= */
+
+.about {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* =================================
+   HALAMAN TIDAK DITEMUKAN
+================================= */
+
+.not-found {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.not-found p {
+    margin: 15px 0;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: #173d2a;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 50px;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #d2e1d5;
+}
+
+/* =================================
+   RESPONSIVE TABLET
+================================= */
+
+@media (max-width: 1000px) {
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .materi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =================================
+   RESPONSIVE HP
+================================= */
+
+@media (max-width: 760px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 5px 0;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 33px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .materi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner h1 {
+        font-size: 27px;
+    }
+
+    .detail-image {
+        height: 230px;
+    }
+
+    .intro h2,
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .question {
+        padding: 18px;
+    }
+
+    .about {
+        padding: 22px;
+    }
+}
+
+/* =================================
+   TAMPILAN KUIS DAN TAHAPAN
+================================= */
+
+.feedback {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.feedback.benar {
+    color: green;
+}
+
+.feedback.salah {
+    color: #d62828;
+}
+
+/* Menyembunyikan soal */
+.hidden-question {
+    display: none !important;
+}
+
+/* Menampilkan soal aktif */
+.active-question {
+    display: block !important;
+}
+
+/* Informasi tahap */
+#stageInfo {
+    margin-bottom: 5px;
+    color: #244b31;
+}
+
+#questionInfo {
+    margin-bottom: 20px;
+    color: #777;
+}
+
+/* Hasil kuis */
+.quiz-result {
+    display: none;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    background: #e4eee2;
+}
+
+.quiz-result h2 {
+    margin-bottom: 10px;
+}
+
+.quiz-result h3 {
+    margin-bottom: 8px;
+}
+
+.quiz-result p {
+    margin-bottom: 15px;
+}
+
+
+/* TOMBOL NEXT */
+
+.next-button {
+    display: inline-block;
+    margin-top: 20px;
+    min-width: 100px;
+    padding: 12px 25px;
+    background: #3f7950;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.next-button:disabled {
+    background: #aab5ac;
+    cursor: not-allowed;
+}
+
+.next-button:not(:disabled):hover {
+    background: #285c3a;
+}
+
+/* =================================
+   TAMPILAN HASIL (DITAMBAH)
+   Daftar soal yang salah
+================================= */
+
+.review-title {
+    margin-top: 20px;
+    margin-bottom: 12px;
+    color: #244b31;
+}
+
+.review-item {
+    background: white;
+    padding: 15px 18px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border-left: 4px solid #d62828;
+}
+
+.review-item p {
+    margin-bottom: 6px;
+}
+
+.review-soal {
+    font-weight: bold;
+}
+
+.review-salah {
+    color: #d62828;
+}
+
+.review-benar {
+    color: green;
+    font-weight: bold;
+}
+
+/* =================================
+   TOMBOL "PELAJARI MATERI" (DITAMBAH)
+================================= */
+
+/* Kartu dibuat flex agar tombol selalu rata di bagian bawah */
+.materi-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.materi-card .card-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.materi-card .card-content h3 {
+    flex-grow: 1;
+}
+
+.materi-btn {
+    align-self: flex-start;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
